@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &277899264481098219
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8408393145782731382}
+  - component: {fileID: 7199015906157188324}
+  - component: {fileID: 7658989098270079756}
+  m_Layer: 0
+  m_Name: Raycast
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8408393145782731382
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 277899264481098219}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0, y: 0.15203771, z: 2420.757}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7199015906157188324
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 277899264481098219}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c48c6e59cdc3dc44bf4a56689769c8a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  raycastMode: 0
+  cam: {fileID: 0}
+  rayDistance: 8
+  interactLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  anim: {fileID: 0}
+  current_outline: {fileID: 0}
+  ui_comp_info: {fileID: 0}
+  text_comp_info: {fileID: 0}
+  current_target: {fileID: 0}
+  uiOffset: {x: 30, y: 50}
+  canvas: {fileID: 0}
+  sc_step_executor: {fileID: 0}
+  holdDuration: 1
+  isHolding: 0
+  actionDone: 0
+  img: {fileID: 0}
+  img_par: {fileID: 0}
+  tangan_kiri: {fileID: 0}
+  current_tool: {fileID: 0}
+  komp_in_hand: {fileID: 0}
+  rak: {fileID: 0}
+  inputDown: 0
+  inputHold: 0
+  inputUp: 0
+  scComp: {fileID: 7658989098270079756}
+--- !u!114 &7658989098270079756
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 277899264481098219}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a4561678a08bb8b4fb3cb1f84e8d3ae4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  compsDefault:
+  - objNames:
+    - Solenoid Good
+    defPos: {x: -0.0074, y: 0.04379982, z: 0}
+    defRot: {x: 0, y: 0, z: 0.5861532, w: 0.8102003}
+  - objNames:
+    - EVAP Automotive Smoke Leak Detector
+    defPos: {x: 0, y: 0.173, z: 0}
+    defRot: {x: -0.70710677, y: 0, z: 0, w: 0.70710677}
+  - objNames:
+    - BezierCurve.049-good
+    - BezierCurve.049-bad
+    defPos: {x: 0.056, y: 0.02899998, z: -0.001}
+    defRot: {x: -0.26329154, y: 0.69524175, z: 0.6194889, w: 0.25209114}
+  - objNames:
+    - Canister Good
+    - Canister Bad
+    defPos: {x: 0.082, y: 0.04500002, z: 0.061}
+    defRot: {x: 0.7067614, y: 0, z: 0, w: -0.70745194}

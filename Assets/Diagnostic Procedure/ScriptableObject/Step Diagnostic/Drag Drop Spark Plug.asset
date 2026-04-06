@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 302f3270164b3764a997526969037311, type: 3}
+  m_Name: Drag Drop Spark Plug
+  m_EditorClassIdentifier: 
+  subSteps:
+  - {fileID: 11400000, guid: e3df64938c852a34e8dc828ad91ff8b3, type: 2}
+  - {fileID: 11400000, guid: 306b3102c231dee4e8b9aaea48ed22f8, type: 2}
+  instructionText:
+  - instructionText: Take the bad Spark Plug component
+    markerID: 6
+    completeBy: 1
+  - instructionText: Put the bad Spark Plug component
+    markerID: 1
+    completeBy: 2
+  - instructionText: Take the good Spark Plug component
+    markerID: 1
+    completeBy: 3
+  - instructionText: Put the good Spark Plug component
+    markerID: 6
+    completeBy: 4
+  stepName: Change  the spark plug
+  location_name: S
+  stepType: change_component
+  isCompletedStep: 0
+  startAnimation: 
+  currentSubIndex: 0
+  index: 0
+  draggableObjectName: thermostat
+  dropTargetName: Busi
+  position: {x: 0, y: 0, z: 0}
+  rotation: {x: 0, y: 0, z: 0}
+  isInstall: 0
+  cek: 0

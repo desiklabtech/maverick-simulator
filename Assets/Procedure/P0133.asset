@@ -1,0 +1,137 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cc138abf5f306d408a6c517a2103cd8, type: 3}
+  m_Name: P0133
+  m_EditorClassIdentifier: 
+  obdCode: P0133
+  codeTitle: Poor Fuel Economy
+  quest:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  quest_template:
+  - {fileID: 11400000, guid: 5a97de06aea48a9428fba7304da25010, type: 2}
+  - {fileID: 11400000, guid: 2b2ba9139eb4e774baff9c3f5511504a, type: 2}
+  - {fileID: 11400000, guid: d6ffc95549c930b40909ec01cbc45878, type: 2}
+  indexKamera: 010000000200000003000000
+  carComponentModelList:
+  - componentName: 
+    componentPrefab: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 0, y: 0, z: 0}
+  - componentName: 
+    componentPrefab: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 0, y: 0, z: 0}
+  - componentName: 
+    componentPrefab: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 0, y: 0, z: 0}
+  - componentName: 
+    componentPrefab: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 0, y: 0, z: 0}
+  - componentName: 
+    componentPrefab: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 0, y: 0, z: 0}
+  procedureItem:
+  - name_comp: O2 sensor
+    desc_before: 
+    desc_after: 
+    isRotateChange: 1
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 0
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  - name_comp: O2 sensor
+    desc_before: 
+    desc_after: 
+    isRotateChange: 1
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 0
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  - name_comp: exhaust
+    desc_before: 
+    desc_after: 
+    isRotateChange: 1
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 0
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  _panelContents:
+  - panelName: Code Description
+    contentDescription: 'This fault indicates a failure in the Closed-Loop Fuel Control
+      system. The Powertrain Control Module (PCM/ECM) is unable to use the signal
+      from the upstream oxygen sensor to make the necessary fine adjustments to the
+      air-fuel ratio.<br><br>Essentially, the engine remains in "open-loop" mode
+      (running on a pre-set map) instead of entering "closed-loop" (making real-time
+      adjustments). This often does not cause noticeable drivability issues, but
+      it will trigger the Check Engine Light and lead to poor fuel economy. The most
+      common causes are a faulty or "lazy" O2 sensor, an exhaust leak, or a wiring
+      problem in the sensor circuit.<br>
+
+      NOTE: Press the Next button to view
+      the details of Key Signs.'
+  - panelName: Key Signs
+    contentDescription: "Also, this code doesn\u2019t come with signs. However, you
+      may see a Check Engine Light come on and fuel economy may become poor.<br>\r\nNOTE:
+      Press the Next button to view the details of Possible Causes.\r"
+  - panelName: Possible Causes
+    contentDescription: "\u2022 A faulty first O2 sensor<br>\r\n\u2022 Short, open
+      or broken wire in the O2 sensor circuit<br>\n\u2022 An exhaust leak<br>\r\nNOTE:
+      Press the Next button to view the details of Diagnostic Procedure.\r"
+  DiagnosticCompleted: 0
+  component_good: []
+  QuestCompleted: 000000
+  procedureSteps:
+  - instructionText: Check all the wiring to first O2 sensor for loose, open or short
+      connections
+    ComponentName: 
+    instructionImage: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  - instructionText: Utilize a wiggle test to know where the voltage drops out
+    ComponentName: 
+    instructionImage: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  - instructionText: Inspect if there are exhaust leaks or air inlet leaks
+    ComponentName: 
+    instructionImage: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  steps:
+  - {fileID: 11400000, guid: 88249f2139f5f80438998e178cd96810, type: 2}
+  - {fileID: 11400000, guid: 543d3403f7565b34d8b1b14fb56f3baa, type: 2}
+  - {fileID: 11400000, guid: c273ab34a83c0d94d9aa540256b18b84, type: 2}

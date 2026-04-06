@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 302f3270164b3764a997526969037311, type: 3}
+  m_Name: Drag Drop Vacuum
+  m_EditorClassIdentifier: 
+  subSteps:
+  - {fileID: 11400000, guid: a54c1fffad729364195958f65d51c224, type: 2}
+  - {fileID: 11400000, guid: 8a42b94fa330b9648b44759778540ec7, type: 2}
+  instructionText:
+  - instructionText: Take the bad Vacuum component
+    markerID: 15
+    completeBy: 1
+  - instructionText: Put the bad Vacuum component
+    markerID: 1
+    completeBy: 2
+  - instructionText: Take the good Vacuum component
+    markerID: 1
+    completeBy: 3
+  - instructionText: Put the good Vacuum component
+    markerID: 15
+    completeBy: 4
+  - instructionText: Take the bad PCV component
+    markerID: 14
+    completeBy: 1
+  - instructionText: Put the bad PCV component
+    markerID: 1
+    completeBy: 2
+  - instructionText: Take the good PCV component
+    markerID: 1
+    completeBy: 3
+  - instructionText: Put the good PCV component
+    markerID: 14
+    completeBy: 4
+  stepName: Change The Thermostat
+  stringPosition: Vacuum
+  location_name: Vacuum
+  stepType: change_component
+  startAnimation: 
+  isCompletedStep: 0
+  currentSubIndex: -1
+  index: -1
+  point_nav: 0
+  draggableObjectName: thermostat
+  dropTargetName: 
+  isInstall: 0
+  cek: 0

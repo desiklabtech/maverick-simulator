@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 302f3270164b3764a997526969037311, type: 3}
+  m_Name: Drag Drop Fuel Injector
+  m_EditorClassIdentifier: 
+  subSteps:
+  - {fileID: 11400000, guid: 57d01b8dd39bc384ca7991d106848058, type: 2}
+  - {fileID: 11400000, guid: b9966b93becc14449b5d6a8e2891826a, type: 2}
+  instructionText:
+  - instructionText: Take the bad Fuel Injector component
+    markerID: 4
+    completeBy: 1
+  - instructionText: Put the bad Fuel Injector component
+    markerID: 1
+    completeBy: 2
+  - instructionText: Take the good Fuel Injector component
+    markerID: 1
+    completeBy: 3
+  - instructionText: Put the good Fuel Injector component
+    markerID: 4
+    completeBy: 4
+  stepName: Change  the spark plug
+  location_name: Fuel Injector
+  stepType: change_component
+  isCompletedStep: 0
+  startAnimation: 
+  currentSubIndex: 0
+  index: 0
+  draggableObjectName: thermostat
+  dropTargetName: Fuel Injector
+  position: {x: 0, y: 0, z: 0}
+  rotation: {x: 0, y: 0, z: 0}
+  isInstall: 0
+  cek: 0

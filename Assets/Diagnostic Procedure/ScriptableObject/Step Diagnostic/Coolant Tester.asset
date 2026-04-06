@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4dd376743cceafd4b8357f2a14ca1daa, type: 3}
+  m_Name: Coolant Tester
+  m_EditorClassIdentifier: 
+  subSteps: []
+  instructionText:
+  - instructionText: 'Sampling: Open the reservoir cap (on a cool engine) and draw
+      the coolant into the tester using the suction bulb.
+
+
+      Use a tools in
+      area coolant'
+    markerID: 19
+    completeBy: 6
+  - instructionText: "Inspection: If the needle shows protection at -37\xB0C (-34\xB0F)
+      and the fluid is between MIN/MAX, it is Good; otherwise, it needs service."
+    markerID: 19
+    completeBy: 7
+  stepName: Coolant Tester
+  stringPosition: Area Coolant
+  location_name: Area Coolant
+  stepType: testing_component
+  isCompletedStep: 0
+  startAnimation: 
+  currentSubIndex: -1
+  index: 2
+  point_nav: 0
+  requiredToolName: Coolant Tester
+  targetName: Area Coolant

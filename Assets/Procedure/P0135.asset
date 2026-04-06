@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cc138abf5f306d408a6c517a2103cd8, type: 3}
+  m_Name: P0135
+  m_EditorClassIdentifier: 
+  obdCode: P0135
+  codeTitle: 
+  quest:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  quest_template:
+  - {fileID: 11400000, guid: 5a97de06aea48a9428fba7304da25010, type: 2}
+  - {fileID: 11400000, guid: 5a97de06aea48a9428fba7304da25010, type: 2}
+  - {fileID: 11400000, guid: 5a97de06aea48a9428fba7304da25010, type: 2}
+  indexKamera: 0a0000000a0000000a000000
+  carComponentModelList: []
+  procedureItem:
+  - name_comp: 
+    desc_before: 
+    desc_after: 
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 1
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  - name_comp: 
+    desc_before: 
+    desc_after: 
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 1
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 0
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  - name_comp: 
+    desc_before: 
+    desc_after: 
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 1
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  _panelContents:
+  - panelName: Code Description
+    contentDescription: This fault indicates an O2 Sensor Heater Circuit Malfunction
+      (Bank 1, Sensor 1). The Powertrain Control Module (PCM) has detected a problem
+      with the heater element of the upstream oxygen sensor on Bank 1. This heater
+      is crucial for bringing the sensor up to operating temperature quickly. A failure
+      in this circuit typically results in a Check Engine Light, decreased fuel economy,
+      and a longer time for the engine to enter closed-loop operation (the most efficient
+      fuel management mode).
+  - panelName: Key Signs
+    contentDescription: "\u2022 Check Engine Light comes on<br>\r\n\u2022 Lower fuel
+      economy<br>\r\n<br>\nNOTE: Press the Next button to view the details of Possible
+      Causes."
+  - panelName: Possible Causes
+    contentDescription: "\u2022 Short, open or broken wire in O2 heating system<br>\r\n\u2022
+      Great resistance in O2 heater element or circuit<br>\r\n<br>\nNOTE: Press the
+      Next button to do the Diagnostic Procedures."
+  DiagnosticCompleted: 0
+  component_good: []
+  QuestCompleted: 000000
+  procedureSteps:
+  - instructionText: Inspect all the wiring to first O2 sensor (bank 1) for loose,
+      open or short connections
+    ComponentName: 
+    instructionImage: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  - instructionText: Perform a wiggle test to find out where the voltage drops out
+    ComponentName: 
+    instructionImage: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  - instructionText: If the code is relentless change the O2 sensor or use an Autel
+      Maxidiag Elite MD802 scanner
+    ComponentName: 
+    instructionImage: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  steps:
+  - {fileID: 11400000, guid: 88249f2139f5f80438998e178cd96810, type: 2}
+  - {fileID: 11400000, guid: 543d3403f7565b34d8b1b14fb56f3baa, type: 2}
+  - {fileID: 11400000, guid: 737e7f9666350ca40b49392a14b47925, type: 2}

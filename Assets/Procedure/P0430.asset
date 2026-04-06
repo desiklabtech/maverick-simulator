@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cc138abf5f306d408a6c517a2103cd8, type: 3}
+  m_Name: P0430
+  m_EditorClassIdentifier: 
+  obdCode: P0430
+  codeTitle: 
+  DiagnosticCompleted: 0
+  QuestCompleted: 0000
+  _panelContents:
+  - panelName: Code Description
+    contentDescription: 'This fault indicates a Catalyst System Efficiency Below
+      Threshold. The Powertrain Control Module (PCM) has determined that the catalytic
+      converter is no longer operating efficiently to reduce harmful pollutants,
+      usually by comparing the readings from the O2 sensors before and after the
+      converter.<br><br>The primary symptoms are an illuminated Check Engine Light,
+      a lack of engine power, and poor fuel economy. While this often means the catalytic
+      converter itself has failed, it can also be triggered by a faulty O2 sensor
+      or an exhaust leak.
+
+      <br>
+
+      NOTE: Press the Next button to view
+      the details of Key Signs.'
+  - panelName: Key Signs
+    contentDescription: "\u2022 Check Engine Light may come on<br>\r\n\u2022 The
+      engine may lack power<br>\n\u2022 Poor fuel economy<br>\r\nNOTE: Press the
+      Next button to view the details of Possible Causes.\r"
+  - panelName: Possible Causes
+    contentDescription: "\u2022 Bad O2 sensor<br>\r\n\u2022 There is a leak in the
+      exhaust system<br>\r\n\u2022 Faulty catalytic converter<br>\nNOTE: Press the
+      Next button to view the details of Diagnostic Procedure.\r"
+  procedureSteps:
+  - instructionText: Inspect exhaust system for any leaks and damages.
+    ComponentName: 
+    instructionImage: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  - instructionText: "When the vehicle is running, Examine the voltage of downstream
+      O2 sensor. If it\u2019s not firm then the catalytic converter is worn out."
+    ComponentName: 
+    instructionImage: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  carComponentModelList: []
+  procedureItem:
+  - name_comp: exhaust
+    desc_before: 
+    desc_after: 
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 0
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+  - name_comp: O2 sensor
+    desc_before: 
+    desc_after: 
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 0
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+  indexKamera: 0000000000000000
+  quest_template:
+  - {fileID: 11400000, guid: 5a97de06aea48a9428fba7304da25010, type: 2}
+  - {fileID: 11400000, guid: d6ffc95549c930b40909ec01cbc45878, type: 2}
+  quest:
+  - {fileID: 0}
+  - {fileID: 0}

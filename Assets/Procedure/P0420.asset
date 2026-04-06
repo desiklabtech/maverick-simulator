@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cc138abf5f306d408a6c517a2103cd8, type: 3}
+  m_Name: P0420
+  m_EditorClassIdentifier: 
+  obdCode: P0420
+  codeTitle: 
+  quest:
+  - {fileID: 0}
+  - {fileID: 0}
+  quest_template:
+  - {fileID: 11400000, guid: 5a97de06aea48a9428fba7304da25010, type: 2}
+  - {fileID: 11400000, guid: d6ffc95549c930b40909ec01cbc45878, type: 2}
+  indexKamera: 0000000000000000
+  carComponentModelList:
+  - componentName: 
+    componentPrefab: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 0, y: 0, z: 0}
+  - componentName: 
+    componentPrefab: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 0, y: 0, z: 0}
+  procedureItem:
+  - name_comp: exhaust
+    desc_before: 
+    desc_after: 
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 0
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  - name_comp: O2 sensor
+    desc_before: 
+    desc_after: 
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 0
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  _panelContents:
+  - panelName: Code Description
+    contentDescription: 'This fault indicates a Catalyst System Efficiency Below
+      Threshold (code P0420). The PCM has determined the catalytic converter is no
+      longer effectively reducing emissions, usually based on readings from the upstream
+      and downstream O2 sensors.<br><br>
+
+      Key symptoms include the Check Engine
+      Light, reduced engine power, and poorer fuel economy. While this often points
+      to a failed catalytic converter, it can also be triggered by a faulty downstream
+      O2 sensor or an exhaust leak.
+
+      <br>
+
+      NOTE: Press the Next button
+      to view the details of Key Signs.'
+  - panelName: Key Signs
+    contentDescription: "\u2022 Check Engine Light may come on<br>\r\n\u2022 The
+      engine doesn\u2019t have power<br>\n\u2022 Lower fuel economy<br>\r\nNOTE:
+      Press the Next button to view the details of Possible Causes.\r"
+  - panelName: Possible Causes
+    contentDescription: "\u2022 Faulty O2 sensor<br>\r\n\u2022 Bad engine coolant
+      temp<br>\r\n\u2022 Wiring to downstream O2 sensor is worn out or poorly done<br>\r\n\u2022
+      A leak in the fuel injector<br>\r\n\u2022 Contaminated oil<br>\n\u2022 Applying
+      leaded fuel where unleaded fuel was needed<br>\n\u2022 The faulty catalytic
+      converter, exhaust pipe, muffler or exhaust manifold<br>\r\nNOTE: Press the
+      Next button to view the details of Diagnostic Procedure.\r"
+  DiagnosticCompleted: 0
+  component_good: []
+  QuestCompleted: 0000
+  procedureSteps:
+  - instructionText: Examine the exhaust system for damage and leaks.
+    ComponentName: 
+    instructionImage: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  - instructionText: "Inspect the voltage of the downstream O2 sensor while the engine
+      is operating. If it\u2019s not steady (jumpy between 0.1 and 0.9 V) then the
+      catalytic converter should be changed"
+    ComponentName: 
+    instructionImage: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  steps:
+  - {fileID: 11400000, guid: c273ab34a83c0d94d9aa540256b18b84, type: 2}
+  - {fileID: 11400000, guid: 5e5cf6f28a4c3e241b06941cbc4fa99a, type: 2}

@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 302f3270164b3764a997526969037311, type: 3}
+  m_Name: Drag Drop ECT Sensor
+  m_EditorClassIdentifier: 
+  subSteps:
+  - {fileID: 11400000, guid: f521d6e0a157dcd4da8ccb01413dc7d4, type: 2}
+  - {fileID: 11400000, guid: 6a8d14e20ff8f8b449820161124f25fd, type: 2}
+  instructionText:
+  - instructionText: Take the bad IAT Sensor component
+    markerID: 11
+    completeBy: 1
+  - instructionText: Put the bad IAT Sensor component
+    markerID: 1
+    completeBy: 2
+  - instructionText: Take the good IAT Sensor component
+    markerID: 1
+    completeBy: 3
+  - instructionText: Put the good IAT Sensor component
+    markerID: 11
+    completeBy: 4
+  - instructionText: Take the bad ECT Sensor component
+    markerID: 11
+    completeBy: 1
+  - instructionText: Put the bad ECT Sensor component
+    markerID: 1
+    completeBy: 2
+  - instructionText: Take the good ECT Sensor component
+    markerID: 1
+    completeBy: 3
+  - instructionText: Put the good ECT Sensor component
+    markerID: 11
+    completeBy: 4
+  stepName: Change the Sensor
+  stringPosition: ECT Sensor
+  location_name: ECT Sensor
+  stepType: change_component
+  startAnimation: 
+  isCompletedStep: 0
+  currentSubIndex: 0
+  index: 0
+  point_nav: 0
+  draggableObjectName: ECT Sensor
+  dropTargetName: ECT Sensor
+  isInstall: 0
+  cek: 0

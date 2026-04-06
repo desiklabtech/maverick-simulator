@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cc138abf5f306d408a6c517a2103cd8, type: 3}
+  m_Name: P0171
+  m_EditorClassIdentifier: 
+  obdCode: P0171
+  codeTitle: 
+  _panelContents:
+  - panelName: Code Description
+    contentDescription: 'This fault indicates a System Too Lean (Bank 1) condition,
+      commonly associated with code P0171. The Powertrain Control Module (PCM) has
+      detected an excess of oxygen in the exhaust stream, meaning the air-fuel mixture
+      has too much air or not enough fuel.<br><br>This imbalance often results from
+      unmetered air entering the engine after the mass airflow sensor. Key symptoms
+      include a rough idle, hesitation or surging during acceleration, and a noticeable
+      decrease in engine power. Common causes include vacuum leaks (like a stuck-open
+      PCV valve) or a dirty/faulty Mass Airflow (MAF) sensor.<br>
+
+      NOTE: Press
+      the Next button to view the details of Key Signs.'
+  - panelName: Key Signs
+    contentDescription: "\u2022 The decrease in engine power<br>\r\n\u2022 The vehicle
+      hesitates then surges when accelerated<br>\n\u2022 It is rough idle<br>\nNOTE:
+      Press the Next button to view the details of Possible Causes.\r"
+  - panelName: Possible Causes
+    contentDescription: "\u2022 Bad or defective MAF sensor<br>\r\n\u2022 MAF sensor
+      has a vacuum leak<br>\r\n\u2022 Positive Crankcase Ventilation (PCV) valve
+      is stuck in an open position<br>\n\u2022 A leakage either in PCV or vacuum
+      system<br>\r\nNOTE: Press the Next button to view the details of Diagnostic
+      Procedures.\r"
+  procedureSteps:
+  - instructionText: Check MAF sensor in bank 1 for dirt and debris
+    ComponentName: 
+    instructionImage: {fileID: 0}
+  - instructionText: Inspect whether fuel pressure is correct
+    ComponentName: 
+    instructionImage: {fileID: 0}
+  - instructionText: Inspect vacuum for leaks
+    ComponentName: 
+    instructionImage: {fileID: 0}
+  - instructionText: Inspect PCV for leaks
+    ComponentName: 
+    instructionImage: {fileID: 0}
+  carComponentModelList: []
+  component_good: []
+  procedureItem:
+  - name_comp: maf_sensor
+  - name_comp: fuel_pressure
+  - name_comp: vacuum
+  indexKamera: 040000000400000004000000
+  DiagnosticCompleted: 0
+  QuestCompleted: 00000000
+  steps:
+  - {fileID: 11400000, guid: 3c9076989909d9740b6118bd7e7d126f, type: 2}
+  - {fileID: 11400000, guid: ec0240ee798287846aa7f90246f5b591, type: 2}
+  - {fileID: 11400000, guid: 3212c16cf7b35364e9bb472348c582c9, type: 2}
+  - {fileID: 11400000, guid: 22d60bbb3ff82394ab8627be9b9a5ece, type: 2}

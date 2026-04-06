@@ -1,0 +1,142 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cc138abf5f306d408a6c517a2103cd8, type: 3}
+  m_Name: P0128
+  m_EditorClassIdentifier: 
+  obdCode: P0128
+  codeTitle: 
+  quest:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  quest_template:
+  - {fileID: 11400000, guid: 5a97de06aea48a9428fba7304da25010, type: 2}
+  - {fileID: 11400000, guid: 5a97de06aea48a9428fba7304da25010, type: 2}
+  - {fileID: 11400000, guid: 5a97de06aea48a9428fba7304da25010, type: 2}
+  - {fileID: 11400000, guid: 5a97de06aea48a9428fba7304da25010, type: 2}
+  indexKamera: 07000000080000000900000009000000
+  carComponentModelList: []
+  procedureItem:
+  - name_comp: coolant
+    desc_before: The coolant strength and level have not yet been inspected to determine
+      whether they are within the recommended range.
+    desc_after: The coolant strength and level have been inspected and confirmed
+      to be within the recommended range.
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 0
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+    isMatChange: 1
+    mats: {fileID: 2100000, guid: c27fffa289a45034d95924fbb66cba9c, type: 2}
+    need: 0
+  - name_comp: iat_sensor
+    desc_before: The IAT sensor, ECT sensor, and coolant fan have not yet been checked
+      to determine whether they are functioning properly.
+    desc_after: The IAT sensor, ECT sensor, and coolant fan have been inspected and
+      confirmed to be functioning properly.
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 1
+    questComp: filter
+    compParent: Hyundai Sonata
+    pos: {x: -1.9414015, y: 2.2500005, z: 22.582531}
+    rot: {x: 270, y: 128.98888, z: 0}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  - name_comp: thermostat
+    desc_before: The functionality of the IAT sensor, ECT sensor, coolant fan, and
+      thermostat has not yet been verified to identify the source of the issue.
+    desc_after: The IAT sensor, ECT sensor, and coolant fan have been inspected and
+      found to be functioning properly. Therefore, the thermostat is identified as
+      the component causing the issue.
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 1
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  - name_comp: thermostat
+    desc_before: The functionality of the IAT sensor, ECT sensor, coolant fan, and
+      thermostat has not yet been verified to identify the source of the issue.
+    desc_after: The IAT sensor, ECT sensor, and coolant fan have been inspected and
+      found to be functioning properly. Therefore, the thermostat is identified as
+      the component causing the issue.
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 1
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  _panelContents:
+  - panelName: Code Description
+    contentDescription: "This condition describes an Engine Under-Temperature fault.
+      The Powertrain Control Module (PCM) has detected that the engine has failed
+      to reach its required operating temperature within a specified amount of time.
+      Key signs include the Check Engine Light illuminating, the engine taking abnormally
+      long to warm up, and the temperature gauge dropping when the car is moving
+      at high speed. The most common cause is a thermostat stuck in the open position.\t"
+  - panelName: Key Signs
+    contentDescription: "\u2022 Check Engine Light may turn on<br>\r\n\u2022 The
+      engine temp drops when the car is in high speed<br>\r\n\u2022 The engine takes
+      abnormally long to warm<br>\r\n<br>\nNOTE: Press the Next button to view the
+      details of Possible Causes."
+  - panelName: Possible Causes
+    contentDescription: "\u2022 The thermostat is leaking or stuck in the open position<br>\r\n\u2022
+      The engine coolant level is too low<br>\r\n\u2022 Defective IAT sensor<br>\r\n\u2022
+      Bad ECT sensor<br>\r\n\u2022 Faulty cooling fan<br>\r\n<br>\nNOTE: Press the
+      Next button to do the Diagnostic Procedures."
+  DiagnosticCompleted: 0
+  component_good:
+  - {fileID: 11400000, guid: 48c0ef6a95857c74cb6d0e9ae9aba8bd, type: 2}
+  - {fileID: 11400000, guid: 89e33859ef484564eb0b6820062fead3, type: 2}
+  QuestCompleted: 00000000
+  procedureSteps:
+  - instructionText: Inspect whether coolant strength and level are in the suggested
+      range
+    ComponentName: 
+    instructionImage: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  - instructionText: Find out whether IAT sensor
+    ComponentName: 
+    instructionImage: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  - instructionText: Find out whether ECT sensor
+    ComponentName: 
+    instructionImage: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  - instructionText: If all the above are okay then the thermostat is the one with
+      an issue
+    ComponentName: 
+    instructionImage: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  steps:
+  - {fileID: 11400000, guid: 8282d0cd43aa5ea448df96f87b642def, type: 2}
+  - {fileID: 11400000, guid: 6acf909f645856a41ad37eb63aae30f5, type: 2}
+  - {fileID: 11400000, guid: 36a91048a6648824fbe705a57fa48c6c, type: 2}
+  - {fileID: 11400000, guid: 6802dba8f4aa16448b85d21dfdd7a67a, type: 2}

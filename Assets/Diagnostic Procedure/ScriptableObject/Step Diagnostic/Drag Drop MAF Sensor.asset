@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 302f3270164b3764a997526969037311, type: 3}
+  m_Name: Drag Drop MAF Sensor
+  m_EditorClassIdentifier: 
+  subSteps:
+  - {fileID: 11400000, guid: b46bb0da95c9048479387a9d822c24c8, type: 2}
+  - {fileID: 11400000, guid: 1dff079ed7c1d2148a06146f7f09ca3c, type: 2}
+  instructionText:
+  - instructionText: Take the bad MAF Sensor component
+    markerID: 9
+    completeBy: 1
+  - instructionText: Put the bad MAF Sensor component
+    markerID: 1
+    completeBy: 2
+  - instructionText: Take the good MAF Sensor component
+    markerID: 1
+    completeBy: 3
+  - instructionText: Put the good MAF Sensor component
+    markerID: 9
+    completeBy: 4
+  stepName: Change The Thermostat
+  location_name: MAF Sensor
+  stepType: change_component
+  isCompletedStep: 0
+  startAnimation: 
+  currentSubIndex: -1
+  index: -1
+  draggableObjectName: thermostat
+  dropTargetName: MAF Sensor
+  position: {x: 0, y: 0, z: 0}
+  rotation: {x: 0, y: 0, z: 0}
+  isInstall: 0
+  cek: 0

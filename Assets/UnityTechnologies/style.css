@@ -1,0 +1,176 @@
+* {
+	color: white;
+	padding: 0;
+	margin: 0;
+}
+
+.aspect {
+	aspect-ratio: 16/9;
+}
+
+#unity-container {
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	background: #1d5fb7;
+}
+
+#unity-container canvas {
+	transform: translate(-50%, -50%);
+	top: 50%;
+	left: 50%;
+	position: absolute;
+}
+
+#unity-container.unity-desktop {
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+}
+
+#unity-container.unity-mobile {
+	width: 100%;
+	height: 100%;
+}
+
+.unity-mobile #unity-canvas {
+	width: 100%;
+	height: 100%;
+}
+
+#unity-canvas {
+	background: #1d5fb7;
+}
+
+
+#unity-container #unity-loading-bar {
+	text-align: center;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	width: 100%;
+	height: 100%;
+}
+
+.unity-logo-container {
+	width: 100%;
+	height: 25%;
+}
+
+#unity-logo {
+	background: url("../img/Logo.png") no-repeat center;
+	width: 100%;
+	height: 100%;
+	background-size: contain;
+}
+
+#loadingBox {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+  }
+  
+  #unity-progress-bar-empty {
+	float: left;
+	width: 40%;
+	margin-top: 34px;
+	height: 20px;
+	background: url("../img/progressEmpty.png") no-repeat center;
+  }
+  
+  #unity-progress-bar-full {
+	float: left;
+	height: 100%;
+	width: 0%;
+	background: url("../img/progressFull.png") no-repeat center;
+  }
+
+#unity-loading-container {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+#text {
+	font-size: 6vh;
+	margin-top: 32px;
+}
+
+.wrapper {
+	width: 100%;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+#unity-fullscreen-button {
+	position: absolute;
+	width: 38px;
+	height: 38px;
+	z-index: -999999;
+	background: url("./image/fullScreen_on.png") no-repeat center;
+}
+
+#unity-warning {
+	position: absolute;
+	left: 50%;
+	top: 5%;
+	transform: translate(-50%);
+	background: white;
+	padding: 10px;
+	display: none;
+}
+
+#unity-footer {
+	position: absolute;
+	position: absolute;
+	left: 90%;
+	top: 90%;
+	transform: translate(-50%, -50%);
+}
+
+@media (min-aspect-ratio: 16/9) {
+	#unity-container canvas {
+		height: inherit;
+		width: auto;
+	}
+
+	#unity-loading-bar {
+		width: 1600px;
+		height: inherit;
+	}
+}
+
+
+@media only screen and (max-device-width: 1920px) {
+	#unity-container canvas {
+		width: inherit;
+		height: auto;
+	}
+
+	#unity-loading-bar {
+		width: inherit;
+	}
+}
+
+@media (min-aspect-ratio: 16/9) {
+	#unity-container canvas {
+		height: inherit;
+		width: auto;
+	}
+
+	#unity-loading-bar {
+		width: 1600px;
+		height: inherit;
+	}
+}
+
+@media (min-width: 768px) {
+	.unity-logo-container {
+		height: 50%;
+	}
+
+}

@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 302f3270164b3764a997526969037311, type: 3}
+  m_Name: Drag Drop Canister
+  m_EditorClassIdentifier: 
+  subSteps:
+  - {fileID: 11400000, guid: 8ac7454e1d1c8884ab18d15676a8c601, type: 2}
+  - {fileID: 11400000, guid: 87d33d49c2ab04542858bcd2e60510c7, type: 2}
+  instructionText:
+  - instructionText: Take the bad Canister component
+    markerID: 13
+    completeBy: 1
+  - instructionText: Put the bad Canister component
+    markerID: 1
+    completeBy: 2
+  - instructionText: Take the good Canister component
+    markerID: 1
+    completeBy: 3
+  - instructionText: Put the good Canister component
+    markerID: 13
+    completeBy: 4
+  stepName: Drag Drop Canister
+  location_name: Canister Area
+  stepType: change_component
+  isCompletedStep: 0
+  startAnimation: animation_pipa_canister_lepas
+  currentSubIndex: 0
+  index: 0
+  draggableObjectName: canister
+  dropTargetName: Canister Area
+  position: {x: 0, y: 0, z: 0}
+  rotation: {x: 0, y: 0, z: 0}
+  isInstall: 0
+  cek: 0

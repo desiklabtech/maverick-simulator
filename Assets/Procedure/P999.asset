@@ -1,0 +1,197 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cc138abf5f306d408a6c517a2103cd8, type: 3}
+  m_Name: P999
+  m_EditorClassIdentifier: 
+  obdCode: P999
+  codeTitle: Testing All Procedures
+  quest:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  quest_template:
+  - {fileID: 11400000, guid: 5a97de06aea48a9428fba7304da25010, type: 2}
+  - {fileID: 11400000, guid: 5a97de06aea48a9428fba7304da25010, type: 2}
+  - {fileID: 11400000, guid: 5a97de06aea48a9428fba7304da25010, type: 2}
+  - {fileID: 11400000, guid: d6ffc95549c930b40909ec01cbc45878, type: 2}
+  - {fileID: 11400000, guid: d6ffc95549c930b40909ec01cbc45878, type: 2}
+  - {fileID: 11400000, guid: d6ffc95549c930b40909ec01cbc45878, type: 2}
+  - {fileID: 11400000, guid: d6ffc95549c930b40909ec01cbc45878, type: 2}
+  indexKamera: 00000000010000000200000003000000040000000500000006000000
+  carComponentModelList: []
+  procedureItem:
+  - name_comp: gas_cap
+    desc_before: The gas cap is not mounted firmly. Please inspect and secure it
+      properly.
+    desc_after: The gas cap is now mounted firmly.
+    isRotateChange: 1
+    rotation: {x: 180, y: 0, z: 90}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 0
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  - name_comp: evap
+    desc_before: "EVAP hose is disconnected or damaged \u2014 inspection required."
+    desc_after: EVAP hoses are securely connected and in good condition now.
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 1
+    questComp: evap
+    compParent: Hyundai Sonata
+    pos: {x: 5.316125, y: -1.5398908, z: 20.400997}
+    rot: {x: 270, y: 128.98888, z: 0}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  - name_comp: fuel_tank
+    desc_before: "Charcoal canister or fuel tank may have leaks/cracks \u2014 inspection
+      required."
+    desc_after: No leaks or cracks found in the charcoal canister or fuel tank after
+      inspection.
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 1
+    questComp: fuel_tank
+    compParent: Hyundai Sonata
+    pos: {x: -24.561321, y: -1.54, z: 39.014137}
+    rot: {x: 270, y: 128.98888, z: 0}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  - name_comp: gas_cap
+    desc_before: Gas cap suspected to be defective. Proceed with replacement.
+    desc_after: "New gas cap installed \u2014 issue resolved."
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 1
+    questComp: gas_cap
+    compParent: Hyundai Sonata
+    pos: {x: -30.569443, y: 1.8189998, z: 37.569492}
+    rot: {x: 359.06342, y: 132.60454, z: 14.503415}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  - name_comp: gas_cap
+    desc_before: Gas cap suspected to be defective. Proceed with replacement.
+    desc_after: "New gas cap installed \u2014 issue resolved."
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 1
+    questComp: gas_cap
+    compParent: Hyundai Sonata
+    pos: {x: -30.569443, y: 1.8189998, z: 37.569492}
+    rot: {x: 359.06342, y: 132.60454, z: 14.503415}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  - name_comp: gas_cap
+    desc_before: Gas cap suspected to be defective. Proceed with replacement.
+    desc_after: "New gas cap installed \u2014 issue resolved."
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 1
+    questComp: gas_cap
+    compParent: Hyundai Sonata
+    pos: {x: -30.569443, y: 1.8189998, z: 37.569492}
+    rot: {x: 359.06342, y: 132.60454, z: 14.503415}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  - name_comp: gas_cap
+    desc_before: Gas cap suspected to be defective. Proceed with replacement.
+    desc_after: "New gas cap installed \u2014 issue resolved."
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 1
+    questComp: gas_cap
+    compParent: Hyundai Sonata
+    pos: {x: -30.569443, y: 1.8189998, z: 37.569492}
+    rot: {x: 359.06342, y: 132.60454, z: 14.503415}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  _panelContents:
+  - panelName: Code Description
+    contentDescription: "This error code signifies that your vehicle's computer has
+      identified a large leak in the Evaporative Emission Control (EVAP) system,
+      which is responsible for capturing and containing fuel vapors. When this fault
+      occurs, you will almost certainly see the Check Engine Light illuminate on
+      your dashboard and may notice a distinct drop in your fuel economy. The most
+      frequent and simple cause is an issue with the gas cap; it could be loose,
+      missing, worn out, or even a non-compatible aftermarket cap that doesn't seal
+      properly. If the gas cap is secure and in good condition, the leak is likely
+      due to bad or loose EVAP hoses that have cracked, disconnected, or deteriorated
+      over time.<br>\r\nNOTE: Press the Next button to view the details of Key Signs.\r"
+  - panelName: Key Signs
+    contentDescription: "\u2022 Check Engine Light may turn on<br>\r\n\u2022 Lower
+      fuel economy<br>\nNOTE: Press the Next button to view the details of Possible
+      Causes.\r"
+  - panelName: Possible Causes
+    contentDescription: "\u2022 Bad or loose EVAP hoses<br>\r\n\u2022 The gas cap
+      is loose, missing or worn out<br>\r\n\u2022 Non-compatible gas cap<br>\r\nNOTE:
+      Press the Next button to view the details of Diagnostic Procedures.\r"
+  DiagnosticCompleted: 0
+  QuestCompleted: 00000000000000
+  procedureSteps:
+  - instructionText: "If the above doesn\u2019t solve the issue, then conduct a smoke
+      test"
+    ComponentName: 
+    instructionImage: {fileID: 0}
+  - instructionText: "Inspect CPS voltage if it\u2019s within the manufacturer\u2019s
+      specs. If it\u2019s not changed the sensor"
+    ComponentName: 
+    instructionImage: {fileID: 0}
+  - instructionText: Use tools to clean the component
+    ComponentName: 
+    instructionImage: {fileID: 0}
+  - instructionText: Connect the OBD2 Scanner to see the details of error
+    ComponentName: 
+    instructionImage: {fileID: 0}
+  - instructionText: Use EVAP Smoke Tester to see leak in the component
+    ComponentName: 
+    instructionImage: {fileID: 0}
+  - instructionText: Check the connection with wiggle test
+    ComponentName: 
+    instructionImage: {fileID: 0}
+  - instructionText: Check the coolant with coolant tester
+    ComponentName: 
+    instructionImage: {fileID: 0}
+  steps:
+  - {fileID: 11400000, guid: a71809e03721eb947aa24d63aa2c993c, type: 2}
+  - {fileID: 11400000, guid: 735cce54e155f74499deccdaabea94eb, type: 2}
+  - {fileID: 11400000, guid: 31484f036c3262b459a196ad329a4d0d, type: 2}
+  - {fileID: 11400000, guid: 74a642cd5b897844fb61ff69ab4f27c7, type: 2}
+  - {fileID: 11400000, guid: 23a0f1a59a7a4b64c88d618c51d162ac, type: 2}
+  - {fileID: 11400000, guid: 638b336831be57d46ab827b61cb95991, type: 2}
+  - {fileID: 11400000, guid: 8282d0cd43aa5ea448df96f87b642def, type: 2}

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6159a7ad404fe4c4ca78b7bee5b5253b, type: 3}
+  m_Name: Test Voltage O2 Sensor
+  m_EditorClassIdentifier: 
+  subSteps: []
+  instructionText: []
+  stepName: Test Voltage O2 Sensor
+  location_name: O2 Sensor
+  stepType: 
+  isCompletedStep: 1
+  startAnimation: 
+  currentSubIndex: -1
+  index: 0
+  draggableObjectName: 
+  dropTargetName: O2 Sensor
+  panel_: {fileID: 3358394107914999521, guid: 16282f4b6dd8dd14086c448667c0f32e, type: 3}
+  panel_spawn: {fileID: 0}

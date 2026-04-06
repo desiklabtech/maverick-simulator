@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cc138abf5f306d408a6c517a2103cd8, type: 3}
+  m_Name: P0118
+  m_EditorClassIdentifier: 
+  obdCode: P0118
+  codeTitle: 
+  DiagnosticCompleted: 0
+  QuestCompleted: 0000
+  _panelContents:
+  - panelName: Code Description
+    contentDescription: 'This fault indicates an Engine Coolant Temperature (ECT)
+      Sensor Circuit Low condition, commonly associated with code P0117. The Powertrain
+      Control Module (PCM) is receiving an illogically low temperature signal (e.g.,
+      below freezing) from the sensor, even after the engine has been running long
+      enough to warm up.<br><br>Because the PCM believes the engine is extremely
+      cold, it commands a maximum-rich fuel mixture (dumping excess fuel) to compensate.
+      This severe over-fueling "floods" the engine, directly causing the primary
+      symptoms: black smoke from the tailpipe, very poor fuel economy, a rough idle,
+      and difficulty starting (or failing to start at all). The most common cause
+      is a defective ECT sensor or a short in the sensor''s wiring.
+
+      NOTE:
+      Press the Next button to view the details of Key Signs.'
+  - panelName: Key Signs
+    contentDescription: "\u2022 Check Engine Light comes on<br>\r\n\u2022 Bad fuel
+      economy<br>\n\u2022 Engine fails to idle and may not start at all<br>\n\u2022
+      The engine produces black smoke (visible at tailpipe)<br>\nNOTE: Press the
+      Next button to view the details of Possible Causes."
+  - panelName: Possible Causes
+    contentDescription: "\u2022 Defective ECT sensor<br>\r\n\u2022 Open or short
+      in ECT signal or ground circuit<br>\r\n\u2022 PCM is defective<br>\r\nNOTE:
+      Press the Next button to view the details of Diagnostic Procedures."
+  procedureSteps:
+  - instructionText: "Utilize an OBD2 scan tool, check the reading of ECT. If it\u2019s
+      a logical reading then the issue is intermittent."
+    ComponentName: 
+    instructionImage: {fileID: 0}
+  - instructionText: "Conduct a wiggle test while looking out for drop-outs. If there
+      are any then there\u2019s a poor connection to or from the ECT sensor."
+    ComponentName: 
+    instructionImage: {fileID: 0}
+  carComponentModelList: []
+  procedureItem:
+  - name_comp: ect sensor
+    desc_before: 
+    desc_after: 
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 0
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+  - name_comp: ect sensor
+    desc_before: 
+    desc_after: 
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 0
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+  indexKamera: 0000000000000000
+  quest_template:
+  - {fileID: 11400000, guid: 5a97de06aea48a9428fba7304da25010, type: 2}
+  - {fileID: 11400000, guid: 2b2ba9139eb4e774baff9c3f5511504a, type: 2}
+  quest:
+  - {fileID: 0}
+  - {fileID: 0}

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 227b7273848766445bbc434f5547842e, type: 3}
+  m_Name: wiggle
+  m_EditorClassIdentifier: 
+  stepName: Wiggle Test
+  stepType: wiggle_component
+  instructionText: Check the connection with wiggle test
+  handPrefab: {fileID: 7350676854717575145, guid: 92f42e421f7cfe24ea5642647ed92f56,
+    type: 3}
+  spawnTargetName: Wiggle Position
+  interactionButtonName: wiggle

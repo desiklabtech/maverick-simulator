@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cc138abf5f306d408a6c517a2103cd8, type: 3}
+  m_Name: P0401
+  m_EditorClassIdentifier: 
+  obdCode: P0401
+  codeTitle: Rough Idle / Engine Shaking
+  DiagnosticCompleted: 0
+  QuestCompleted: 00000000
+  _panelContents:
+  - panelName: Code Description
+    contentDescription: 'This fault indicates an Insufficient EGR (Exhaust Gas Recirculation)
+      Flow condition, commonly associated with code P0401. The Powertrain Control
+      Module (PCM) has detected that the EGR system is not introducing enough exhaust
+      gas back into the intake manifold.<br><br>Since the primary purpose of EGR
+      is to lower combustion temperatures, a lack of flow often results in the main
+      symptom: engine pinging (detonation), especially during acceleration or when
+      the engine is under load.<br><br>Common causes include a blockage in the EGR
+      tube or passages, an EGR valve that is stuck closed or cannot open (e.g., due
+      to a vacuum issue), or a faulty DPFE (Differential Pressure Feedback EGR) sensor
+      that is misreporting the flow rate.<br>
+
+      NOTE: Press the Next button
+      to view the details of Key Signs.'
+  - panelName: Key Signs
+    contentDescription: "\u2022 Engine pinging when the car is at high speed or under
+      load<br>\nNOTE: Press the Next button to view the details of Possible Causes.\r"
+  - panelName: Possible Causes
+    contentDescription: "\u2022 Faulty differential pressure feedback EGR (DPFE)
+      sensor<br>\r\n\u2022 Damaged EGR valve<br>\r\n\u2022 EGR valve can\u2019t open
+      because of lack of vacuum<br>\n\u2022 There is a blockage in EGR tube<br>\r\nNOTE:
+      Press the Next button to view the details of Diagnostic Procedures.\r"
+  procedureSteps:
+  - instructionText: Examine EGR valve and its tubing for deposits
+    ComponentName: 
+    instructionImage: {fileID: 0}
+  - instructionText: "Inspect DPFE sensor voltage to confirm it\u2019s within the
+      recommended range"
+    ComponentName: 
+    instructionImage: {fileID: 0}
+  - instructionText: If not change the sensor. If it is not functioning, change the
+      EGR valve
+    ComponentName: 
+    instructionImage: {fileID: 0}
+  carComponentModelList: []
+  procedureItem:
+  - name_comp: maf_sensor
+    desc_before: MAF sensor is dirty, clean it with mass air flow sensor cleaner
+    desc_after: MAF sensor is clean
+    isRotateChange: 1
+    rotation: {x: 180, y: 0, z: 90}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 0
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+  - name_comp: fuel_pressure
+    desc_before: Check fuel pressure Use a fuel pressure gauge. Ensure the readings
+      meet manufacturer specifications.
+    desc_after: Fuel pressure is normal
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 1
+    questComp: fuel_pressure
+    compParent: Hyundai Sonata
+    pos: {x: 5.316125, y: -1.5398908, z: 20.400997}
+    rot: {x: 270, y: 128.98888, z: 0}
+  - name_comp: vacuum
+    desc_before: Check the vacuum system and PCV (Positive Crankcase Ventilation).
+      Make sure there are no air leaks or cracked hoses.
+    desc_after: Vacuum and PVC no leaks
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 1
+    questComp: vacuum
+    compParent: Hyundai Sonata
+    pos: {x: -24.561321, y: -1.54, z: 39.014137}
+    rot: {x: 270, y: 128.98888, z: 0}
+  indexKamera: 040000000400000004000000
+  quest_template:
+  - {fileID: 11400000, guid: 5a97de06aea48a9428fba7304da25010, type: 2}
+  - {fileID: 11400000, guid: 5a97de06aea48a9428fba7304da25010, type: 2}
+  - {fileID: 11400000, guid: 5a97de06aea48a9428fba7304da25010, type: 2}
+  - {fileID: 11400000, guid: d6ffc95549c930b40909ec01cbc45878, type: 2}
+  quest:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}

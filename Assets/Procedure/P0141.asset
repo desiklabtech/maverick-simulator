@@ -1,0 +1,138 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cc138abf5f306d408a6c517a2103cd8, type: 3}
+  m_Name: P0141
+  m_EditorClassIdentifier: 
+  obdCode: P0141
+  codeTitle: Poor Fuel Economy
+  quest:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  quest_template:
+  - {fileID: 11400000, guid: 5a97de06aea48a9428fba7304da25010, type: 2}
+  - {fileID: 11400000, guid: 2b2ba9139eb4e774baff9c3f5511504a, type: 2}
+  - {fileID: 11400000, guid: d6ffc95549c930b40909ec01cbc45878, type: 2}
+  indexKamera: 010000000200000003000000
+  carComponentModelList:
+  - componentName: 
+    componentPrefab: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 0, y: 0, z: 0}
+  - componentName: 
+    componentPrefab: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 0, y: 0, z: 0}
+  - componentName: 
+    componentPrefab: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 0, y: 0, z: 0}
+  - componentName: 
+    componentPrefab: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 0, y: 0, z: 0}
+  - componentName: 
+    componentPrefab: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 0, y: 0, z: 0}
+  procedureItem:
+  - name_comp: O2 sensor
+    desc_before: 
+    desc_after: 
+    isRotateChange: 1
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 0
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  - name_comp: O2 sensor
+    desc_before: 
+    desc_after: 
+    isRotateChange: 1
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 0
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  - name_comp: O2 sensor
+    desc_before: 
+    desc_after: 
+    isRotateChange: 1
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 0
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  _panelContents:
+  - panelName: Code Description
+    contentDescription: 'This fault indicates an O2 Sensor Heater Circuit Malfunction,
+      commonly associated with code P0141. The Powertrain Control Module (PCM) has
+      determined that the heater element for the downstream oxygen sensor (the one
+      located after the catalytic converter) is not functioning correctly.<br><br>The
+      PCM expects the sensor to warm up and start sending a signal within a set time.
+      If the sensor takes too long to become active, this code is triggered. This
+      failure will illuminate the Check Engine Light and may cause poor fuel economy.
+      The problem is almost always caused by a failed heater element inside the O2
+      sensor itself or an open/short in the heater circuit wiring.<br>
+
+      NOTE:
+      Press the Next button to view the details of Key Signs.'
+  - panelName: Key Signs
+    contentDescription: "\u2022 Check Engine Light comes on<br>\r\n\u2022 Low fuel
+      economy<br>\r\nNOTE: Press the Next button to view the details of Possible
+      Causes.\r"
+  - panelName: Possible Causes
+    contentDescription: "\u2022 Short, open or broken wire in O2 heating system<br>\r\n\u2022
+      High resistance in O2 heater element or circuit<br>\r\nNOTE: Press the Next
+      button to view the details of Diagnostic Procedure.\r"
+  DiagnosticCompleted: 0
+  component_good:
+  - o2_sensor
+  QuestCompleted: 000000
+  procedureSteps:
+  - instructionText: Verify all the wiring to second O2 sensor for loose, open or
+      short connections
+    ComponentName: 
+    instructionImage: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  - instructionText: Perform a wiggle test to know where the voltage drops out
+    ComponentName: 
+    instructionImage: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  - instructionText: If the code is lasting replace the O2 sensor
+    ComponentName: 
+    instructionImage: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  steps:
+  - {fileID: 11400000, guid: 88249f2139f5f80438998e178cd96810, type: 2}
+  - {fileID: 11400000, guid: 543d3403f7565b34d8b1b14fb56f3baa, type: 2}
+  - {fileID: 11400000, guid: 737e7f9666350ca40b49392a14b47925, type: 2}

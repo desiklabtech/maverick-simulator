@@ -1,0 +1,686 @@
+Cube.081|Lit
+Cylinder.139|Lit
+Cube.084|Lit
+Cylinder.140|Black
+Cylinder.136|Black
+Bagian Bawah|Volumetric
+Cube.083|Lit
+Cube.107|Lit
+BezierCurve.042|Lit
+Cube.106|Lit
+Cube.085|Lit
+Circle.002|Material.013
+Circle.004|Lit
+Cylinder.082|Material.109
+Cylinder.148|Material.013
+Cylinder.149|Material.016
+Cylinder.150|Lit
+Cylinder.151|Material.013
+Cylinder.152|Material.013
+Black2.001|Material.084
+Grey.001|Material.083
+Torus.002|Lit
+white2.001|Material.079
+BezierCurve.046|Material.085
+Bolt Hex Low_LowPoly.013|baut.004
+Cylinder.147|black.001
+Black2.001|Material.084
+Grey.001|Material.083
+Torus.002|Lit
+white2.001|Material.079
+BezierCurve.046|Material.085
+Bolt Hex Low_LowPoly.013|baut.004
+Cylinder.147|black.001
+Black2.001|Material.084
+Grey.001|Material.083
+Torus.002|Lit
+white2.001|Material.079
+BezierCurve.046|Material.085
+Bolt Hex Low_LowPoly.013|baut.004
+Cylinder.147|black.001
+Bolt.039 good|Lit
+Bolt.039 ghost|Lit
+Bolt.039 bad|Lit
+Cube.077|Lit
+Cube.109-Rusak|Lit
+Canister Ghost|Transparent
+Canister Good|P
+Canister Bad|Wall_01
+Kabel Output|Black
+BezierCurve.048|Black.001 1
+BezierCurve.066|Black.001 1
+BezierCurve.094|Black.001 1
+Bolt Hex High_LowPoly.009|Bolt Hex High_LowPoly.006
+Bolt Hex High_LowPoly.013|Bolt Hex High_LowPoly.006
+Cube.104|Cube.022,Cube.026 Texture.001
+Cube.105|Cube.004
+Cube.164|Black
+Cube.172|Cube.031
+Cylinder.127|Black.001 1
+Cylinder.135|Cyl.020
+Cylinder.137|baut.004
+Cylinder.142|baut.004
+Cylinder.146|Black
+Nut.002|baut.004
+Plane.021|metal
+Circle.001|gagang
+Circle.003|baut
+Cube.137|body
+Cube.138|ribs
+Cube.163|body
+Cube.165|tutup.001
+Cylinder.023|besi
+Cylinder.024|P
+Cylinder.025|besi
+Cylinder.026|N
+Plane.039|ulir.002
+Plane.040|ulir
+Plane.041|ulir.001
+Plane.042|baut+
+Kap Mesin |Blue,Black,metal
+Pintu Garasi|Blue
+Hyundai_Sonata_2016___Sko_74.002|Red,Red,orangeglass.001
+Hyundai_Sonata_2016___Sko_74.004|Red,Transparan
+Hyundai_Sonata_2016___Sko_74.003|metal,redglass.001
+Hyundai_Sonata_2016___Sko_74.006|chrome,plastic
+Hyundai_Sonata_2016___Sko_27.003|Blue,metal,mirror.001,Blue,Black,white.001,orangeglass.001
+Bolt Hex Low_LowPoly|Bolt Hex Low_LowPoly.002
+Bolt Hex Low_LowPoly.011|Bolt Hex Low_LowPoly.002
+Bolt Pan Low Philips_LowPoly|Bolt Pan Low Philips.001
+Bolt Pan Low Philips_LowPoly.009|Bolt Pan Low Philips.001
+Bolt Pan Low Philips_LowPoly.010|Bolt Pan Low Philips.001
+Bolt Pan Low Philips_LowPoly.011|Bolt Pan Low Philips.001
+Cone.003|hazard
+Cube.080|DASHBOARD
+Cube.348|DASHBOARD
+Cube.365|AC
+Cube.366|hazard jaring
+Cube.367|Lit
+Cylinder.004|silver
+Cylinder.005|silver
+Cylinder.316|Black
+Cylinder.361|Black,Material.1371,Material.1370,Material.1368,Material.1367
+Hyundai_Sonata_2016___Sko_00.001 Remeshed|Blue
+Hyundai_Sonata_2016___Sko_02.001|black
+Hyundai_Sonata_2016___Sko_03|Black
+Hyundai_Sonata_2016___Sko_04|wire_204204204
+Hyundai_Sonata_2016___Sko_06.002|Blue
+Hyundai_Sonata_2016___Sko_07.002|Blue,Black,Blue,Red
+Hyundai_Sonata_2016___Sko_09|Black,interior_mratb,black_intro
+Hyundai_Sonata_2016___Sko_10|Black
+Hyundai_Sonata_2016___Sko_11|Black
+Hyundai_Sonata_2016___Sko_12|interior_third
+Hyundai_Sonata_2016___Sko_13|interior_third
+Hyundai_Sonata_2016___Sko_14|Black
+Hyundai_Sonata_2016___Sko_15|black_intro
+Hyundai_Sonata_2016___Sko_16|Black
+Hyundai_Sonata_2016___Sko_18|Red
+Hyundai_Sonata_2016___Sko_19.001|Transparan
+Hyundai_Sonata_2016___Sko_19.003|Transparan
+Hyundai_Sonata_2016___Sko_21|Transparan
+Hyundai_Sonata_2016___Sko_22|Black
+Hyundai_Sonata_2016___Sko_24|metal
+Hyundai_Sonata_2016___Sko_25|metal
+Hyundai_Sonata_2016___Sko_26|Black
+Hyundai_Sonata_2016___Sko_27.002|Black
+Hyundai_Sonata_2016___Sko_27.005|Blue,metal,mirror.001,Blue,Black,white.001,orangeglass.001
+Hyundai_Sonata_2016___Sko_27.006|Black
+Hyundai_Sonata_2016___Sko_30|black_intro
+Hyundai_Sonata_2016___Sko_34|black_intro
+Hyundai_Sonata_2016___Sko_36|mattemetal
+Hyundai_Sonata_2016___Sko_38|interior_third
+Hyundai_Sonata_2016___Sko_39|Black
+Hyundai_Sonata_2016___Sko_40|metal
+Hyundai_Sonata_2016___Sko_43|mattemetal
+Hyundai_Sonata_2016___Sko_45|Black
+Hyundai_Sonata_2016___Sko_46|black_intro
+Hyundai_Sonata_2016___Sko_47|mattemetal
+Hyundai_Sonata_2016___Sko_49.001|black
+Hyundai_Sonata_2016___Sko_50|Black
+Hyundai_Sonata_2016___Sko_51|Black
+Hyundai_Sonata_2016___Sko_52|Black
+Hyundai_Sonata_2016___Sko_53|red
+Hyundai_Sonata_2016___Sko_54|black_intro
+Hyundai_Sonata_2016___Sko_55|red
+Hyundai_Sonata_2016___Sko_56|Blue,Blue,Blue
+Hyundai_Sonata_2016___Sko_58|red,black_intro,interior_third
+Hyundai_Sonata_2016___Sko_59|red
+Hyundai_Sonata_2016___Sko_60|Black
+Hyundai_Sonata_2016___Sko_66|interior_bej,interior_third
+Hyundai_Sonata_2016___Sko_66.002|Lit,Lit
+Hyundai_Sonata_2016___Sko_68|interior_bej
+Hyundai_Sonata_2016___Sko_69|metal
+Hyundai_Sonata_2016___Sko_70|redglass.001
+Hyundai_Sonata_2016___Sko_71|redglass.001
+Hyundai_Sonata_2016___Sko_73|plastic
+Hyundai_Sonata_2016___Sko_74.005|orangeglass.001
+Hyundai_Sonata_2016___Sko_75|Black
+Hyundai_Sonata_2016___Sko_76.001|orangeglass.001,metal,orangeglass.001,metal
+Hyundai_Sonata_2016___Sko_76.003|orangeglass.001,metal,orangeglass.001,metal
+Hyundai_Sonata_2016___Sko_77|Blue
+Hyundai_Sonata_2016___Sko_77.001|Blue
+Hyundai_Sonata_2016___Sko_79|Red
+Hyundai_Sonata_2016___Sko_80|redglass.001
+Hyundai_Sonata_2016___Sko_81|mattemetal
+Hyundai_Sonata_2016___Sko_82|black_intro
+Hyundai_Sonata_2016___Sko_83|black_intro
+Hyundai_Sonata_2016___Sko_84|interior_dikor
+Hyundai_Sonata_2016___Sko_85|Black
+Hyundai_Sonata_2016___Sko_86|chromedoor1
+Hyundai_Sonata_2016___Sko_87|Black
+Hyundai_Sonata_2016___Sko_88|Black
+Hyundai_Sonata_2016___Sko_89|Black
+Hyundai_Sonata_2016___Sko_90|interior_8shrh
+Hyundai_Sonata_2016___Sko_91|interior_8shrh
+Hyundai_Sonata_2016___Sko_92|black_intro
+Hyundai_Sonata_2016___Sko_93|interior_bej
+Hyundai_Sonata_2016___Sko_94|Black
+Hyundai_Sonata_2016___Sko_95|metal
+Hyundai_Sonata_2016___Sko_97|black_intro_1
+Hyundai_Sonata_2016___Sko_98|Black
+Hyundai_Sonata_2016___Sko_99|Black
+Hyundai_Sonata_2016___Sko_100|black_intro
+Hyundai_Sonata_2016___Sko_101|black_intro_1
+Hyundai_Sonata_2016___Sko_102|metal
+Hyundai_Sonata_2016___Sko_103|mirror
+Hyundai_Sonata_2016___Sko_104.002|interior_bej_door2.001
+Hyundai_Sonata_2016___Sko_104.003|metal,Blue,interior_fourthdoor2.001,interior_bej_door2.001,Blue,white.001
+Hyundai_Sonata_2016___Sko_104.005|metal,Blue,Black,Black,Blue,Black
+Hyundai_Sonata_2016___Sko_104.006|Black
+Hyundai_Sonata_2016___Sko_105|interior_bej
+Hyundai_Sonata_2016___Sko_107|interior_bej
+Hyundai_Sonata_2016___Sko_107.001|Lit
+Hyundai_Sonata_2016___Sko_108|Black
+Hyundai_Sonata_2016___Sko_109|Black,White,White,White
+Hyundai_Sonata_2016___Sko_109.002|Black,White,White,White
+Hyundai_Sonata_2016___Sko_111|Transparan
+Hyundai_Sonata_2016___Sko_111.002|Transparan
+Hyundai_Sonata_2016___Sko_112|metal
+Hyundai_Sonata_2016___Sko_113|Black
+Hyundai_Sonata_2016___Sko_114|plastic
+Hyundai_Sonata_2016___Sko_115|plastic
+Hyundai_Sonata_2016___Sko_118|plastic
+Hyundai_Sonata_2016___Sko_119|Black
+Hyundai_Sonata_2016___Sko_120|plastic
+Hyundai_Sonata_2016___Sko_121|Black
+Hyundai_Sonata_2016___Sko_122|Black
+Hyundai_Sonata_2016___Sko_123|metal
+Hyundai_Sonata_2016___Sko_124|black_intro
+Hyundai_Sonata_2016___Sko_125|Black
+Hyundai_Sonata_2016___Sko_126|interior_mratb
+Hyundai_Sonata_2016___Sko_127|Black
+Hyundai_Sonata_2016___Sko_128|Black
+Hyundai_Sonata_2016___Sko_129|Black
+Hyundai_Sonata_2016___Sko_131|interior_fourthdoor1
+Hyundai_Sonata_2016___Sko_131.001|Black
+Hyundai_Sonata_2016___Sko_132|Black
+Hyundai_Sonata_2016___Sko_133|interior_dikor
+Hyundai_Sonata_2016___Sko_138|Black
+Hyundai_Sonata_2016___Sko_139|Black
+Hyundai_Sonata_2016___Sko_140|black_intro_1
+Hyundai_Sonata_2016___Sko_141|black_intro_1
+Hyundai_Sonata_2016___Sko_142|mattemetal
+Hyundai_Sonata_2016___Sko_143|mattemetal
+Hyundai_Sonata_2016___Sko_149|black
+Hyundai_Sonata_2016___Sko_150.001|black
+Hyundai_Sonata_2016___Sko_151|chrome
+Hyundai_Sonata_2016___Sko_156|metal
+Hyundai_Sonata_2016___Sko_157|Black
+Hyundai_Sonata_2016___Sko_158|Black
+Hyundai_Sonata_2016___Sko_159.001|metal
+Hyundai_Sonata_2016___Sko_159.005|metal
+Hyundai_Sonata_2016___Sko_160.001|orangeglass.001
+Hyundai_Sonata_2016___Sko_160.004|orangeglass.001
+Hyundai_Sonata_2016___Sko_163|Transparan
+Hyundai_Sonata_2016___Sko_165|black
+Hyundai_Sonata_2016___Sko_165.002|Black
+Hyundai_Sonata_2016___Sko_166|carpaint
+Hyundai_Sonata_2016___Sko_166.002|Lit
+Hyundai_Sonata_2016___Sko_167|interior_bej
+Hyundai_Sonata_2016___Sko_172|Black
+Hyundai_Sonata_2016___Sko_188|black
+Hyundai_Sonata_2016___Sko_204|Black
+Hyundai_Sonata_2016___Sko_213|Hitam Silver
+Hyundai_Sonata_2016___Sko_217|Hitam Silver
+Hyundai_Sonata_2016___Sko_225|Black
+Hyundai_Sonata_2016___Sko_226|metal,Black
+Hyundai_Sonata_2016___Sko_227|black
+Hyundai_Sonata_2016___Sko_229|Black
+Hyundai_Sonata_2016___Sko_233|Hitam Silver
+Hyundai_Sonata_2016___Sko_234|orangeglass.001
+Hyundai_Sonata_2016___Sko_236 Remeshed|Blue
+Hyundai_Sonata_2016___Sko_237.004|orangeglass.001,orangeglass.001
+Hyundai_Sonata_2016___Sko_237.005|orangeglass.001,orangeglass.001
+Hyundai_Sonata_2016___Sko_238|metal
+Hyundai_Sonata_2016___Sko_240.002|Blue
+Hyundai_Sonata_2016___Sko_240.004|metal
+Hyundai_Sonata_2016___Sko_240.005|Blue
+Hyundai_Sonata_2016___Sko_240.006|metal
+Hyundai_Sonata_2016___Sko_241.002|Transparan
+Hyundai_Sonata_2016___Sko_241.004|Transparan
+Hyundai_Sonata_2016___Sko_242|plastic
+Hyundai_Sonata_2016___Sko_243.002|Black
+Hyundai_Sonata_2016___Sko_243.004|Black
+Hyundai_Sonata_2016___Sko_246|metal
+Hyundai_Sonata_2016___Sko_247|plastic
+Hyundai_Sonata_2016___Sko_248|metal
+Hyundai_Sonata_2016___Sko_249|metal
+Hyundai_Sonata_2016___Sko_251|Red
+Hyundai_Sonata_2016___Sko_252|orangeglass.001
+Hyundai_Sonata_2016___Sko_259.002 Remeshed.001|metal,metal
+Hyundai_Sonata_2016___Sko_259.002 Remeshed.002|metal,metal
+Hyundai_Sonata_2016___Sko_259.002 Remeshed.003|metal,metal
+Hyundai_Sonata_2016___Sko_259.002 Remeshed.004|metal,metal
+Ketutup|carpaint.005
+large_tire.001|Large_tire.001 Base.001,Large_tire.001 Ulir.001
+large_tire.003|Black,Black
+large_tire.004|Black,Black
+large_tire.005|Black,Black
+BezierCircle.003|EDGE.042
+BezierCircle.004|BC0.002
+BezierCurve.029|Black
+BezierCurve.030|Material.107
+BezierCurve.031|Black
+BezierCurve.032|EDGE.023
+BezierCurve.034|EDGE.042
+BezierCurve.035|EDGE.042
+BezierCurve.036|BC4.001
+BezierCurve.037|Black
+BezierCurve.038|Black
+Bolt Clutch Disk.001|Material.1382
+Bolt Clutch Disk2.001|Material.1382
+Bolt Clutch Disk3.001|Material.1382
+Bolt Clutch Disk4.001|Material.1382
+Bolt Pressure Plate Cover.001|Material.1382
+Bolt Pressure Plate Cover2.001|Material.1382
+Bolt Pressure Plate Cover3.001|Material.1382
+Bolt Pressure Plate Cover4.001|Material.1382
+Bolt Pressure Plate Cover5.001|Material.1382
+Bolt Pressure Plate Cover6.001|Material.1382
+Bolt Pressure Plate Cover7.001|Material.1382
+Bolt Pressure Plate Cover8.001|Material.1382
+Bolt Spring.001|Material.1382
+Bolt Spring2.001|Material.1382
+Bolt Spring3.001|Material.1382
+Bolt Spring4.001|Material.1382
+Bolt Spring5.001|Material.1382
+Bolt Spring6.001|Material.1382
+Bolt Spring7.001|Material.1382
+Bolt Spring8.001|Material.1382
+Bolt Spring9.001|Material.1382
+Bolt Spring10.001|Material.1382
+Bolt Spring11.001|Material.1382
+Bolt Spring12.001|Material.1382
+Bolt Spring13.001|Material.1382
+Bolt Spring14.001|Material.1382
+Bolt Spring15.001|Material.1382
+Bolt Spring16.001|Material.1382
+Bolt.059|baut.004
+Bolt.060|baut.005
+Bolt.061|baut.005
+Bolt.062|baut.005
+Bolt.063|baut.004
+Bolt.064|metal
+Bolt.065|baut.004
+Bolt.066|baut.004
+Bolt.067|baut.004
+Bolt.068|baut.004
+Bolt.069|baut.004
+Bolt.070|EDGE.042
+Bolt.071|metal
+Bolt.072|baut.004
+Bolt.073|metal
+Bolt.087|metal
+Bolt.088|metal
+Bolt.089|baut.004
+Bolt.090|baut.004
+Bolt.091|baut.004
+Bolt.092|baut.004
+Bolt.093|baut.004
+Bolt.094|EDGE.042
+Bolt.095|baut.004
+Bolt.096|baut.004
+Bolt.097|baut.004
+Bolt.098|baut.004
+Bolt.099|bolt3.002
+Bolt.100|baut.004
+Bolt.101|baut.004
+cap_sparkplug.011|Black
+cap_sparkplug.012|Black
+cap_sparkplug.013|Black
+cap_sparkplug.014|Black
+Circle.020|circle10.002
+Circle.022|EDGE.042
+Circle.023|pengunci push piston.003
+Circle.024|circle0
+clutch|Material.931
+Clutch Disk2.001|Material.1390,Material.1391
+Clutch Disk3.001|Material.1382
+Clutch Release Fork.001|Material.930
+ClutchDisk.001|Material.1390,Material.1391
+Cover Spring Clutch Disk.001|Material.931
+Cube.065|EDGE.042
+Cube.066|Engine
+Cube.067|Material.112,EDGE.019
+Cube.068|Material.112,EDGE.019
+Cube.069|Material.112,EDGE.019
+Cube.070|Black,EDGE.019
+Cube.071|metal
+Cube.072|EDGE.023
+Cube.073|cube33.003
+Cube.074|EDGE.042
+Cube.075|EDGE.042
+Cube.086|Material.114
+Cube.087|Material.115
+Cube.088|EDGE.042
+Cube.089|cube5
+Cube.090|Engine
+Cube.091|Engine
+Cube.092|Black,Black,Black
+Cube.093|EDGE.023
+Cube.094|EDGE.023
+Cylinder.047|CamTymeG.007
+Cylinder.078|cyl750.002
+Cylinder.080|cyl688.002
+Cylinder.081|Black
+Cylinder.083|Black
+Cylinder.084|cyl1650.002
+Cylinder.085|cyl1647.002
+Cylinder.086|cyl1648.002
+Cylinder.087|cyl1647.002
+Cylinder.088|Black
+Cylinder.089|cyl1639.002
+Cylinder.090|Black
+Cylinder.091|Black
+Cylinder.092|Black
+Cylinder.093|Black
+Cylinder.094|Black
+Cylinder.095|Material.110
+Cylinder.096|cyl660.003
+Cylinder.097|Brown
+Cylinder.098|Material.110
+Cylinder.100|Brown
+Cylinder.101|Material.110
+Cylinder.102|Brown
+Cylinder.103|metal,metal
+Cylinder.104|Material.110
+Cylinder.105|Brown
+Cylinder.106|metal,EDGE.017
+Cylinder.107|cyl40.002
+Cylinder.108|cyl39.002
+Cylinder.109|cyl660.003
+Cylinder.110|Material.111
+Cylinder.111|EDGE.023
+Cylinder.112|EDGE.042
+Cylinder.113|BC14.002
+Cylinder.114|Lit
+Cylinder.115|Engine
+Cylinder.116|Engine
+Cylinder.117|Engine
+Cylinder.536|CamTymeG.004
+Cylinder.1595|cyl1595
+Cylinder.1596|Cylinder.003
+Cylinder.1602|EDGE.042
+Cylinder.1615|EDGE.042
+Echaust_L.001|Black
+Flywheel|flywheel.001
+Flywheel drive teeth Scaled|Acciaio.017
+Flywheel.001|Material.931
+Gear.007|Material.1382
+GM Throttle Body 1257080 Rme75.001|metal
+Lightweight aluminium cover.001|Material.930,Material.940
+NurbsPath.004|metal
+Plane.005|EDGE.042
+Pressure Plate|plate
+Pressure Plate Cover.001|Material.930
+Pressure Plate.001|Material.1382
+Spring Clutch Disk.001|Material.931
+Spring Pressure.001|Material.1382
+tes.001|Lit
+Text|Black
+Torus.001|Red
+Torus.003|Red
+Torus.005|Red
+Torus.006|Red
+Pintu Penutup Gas|Blue
+Gas Cap ghost|Transparent
+Gas Cap good|hazard jaring
+Gas Cap bad|Light Red
+BezierCircle|Material.034
+BezierCurve.021|Lit
+BezierCurve.022|Material.085
+Black|Material.084
+Black2|Material.084
+Bolt.001|Material.082
+Bolt.002|Material.089
+Bolt.006|Material.091
+Bolt.007|Material.037
+Bolt.008|Material.090
+Bolt.009|Material.092
+Bolt.010|Material.089
+Bolt.011|Material.092
+Circle|Material.014
+Circle.005|Material.092
+Circle.007|Material.092
+Circle.008|Material.090
+Circle.009|Material.088
+Circle.010|Material.078
+Circle.011|Material.062
+Circle.012|Material.063
+Circle.013|Material.061
+Circle.014|Material.061
+Circle.015|Material.061
+Circle.016|Material.012
+Cube.095|Material.034
+Cube.096|Material.034
+Cube.097|Material.060
+Cube.098|Material.024
+Cube.099|Material.005
+Cube.100|Material.039
+Cube.101|Material.079
+Cylinder.061|Black
+Cylinder.062|metal
+Cylinder.065|metal
+Cylinder.066|Material.028
+Cylinder.068|Material.087
+Cylinder.069|Material.086
+Cylinder.073|Material.007
+Cylinder.074|Material.025
+Cylinder.075|Material.043
+Cylinder.077|Material.022
+Cylinder.118|Material.011
+Cylinder.119|Material.040
+Cylinder.122|Material.047
+Cylinder.125|Lit
+Cylinder.126|Material.049
+Grey|Material.083
+NurbsPath.001|Black
+NurbsPath.002|Material.089
+NurbsPath.005|Material.044
+NurbsPath.006|Material.091
+NurbsPath.007|Material.037
+Nut|Material.092
+Nut.000|Material.088
+Nut.001|Material.089
+Nut.003|Material.093
+Nut.004|Material.091
+Nut.005|Material.089
+Nut.006|Material.082
+Nut.007|Lit
+Nut.008|Lit
+Nut.009|Material.036
+Nut.010|Material.036
+Red|Material.081
+White|Material.080
+BezierCurve.050|Lit
+Bolt.003|Lit
+Bolt.005|Lit
+Bolt.012|Lit
+Bolt.013|Lit
+Bolt.014|Lit
+Bolt.015|Lit
+Bolt.016|Material.017
+Bolt.017|Material.017
+Bolt.018|Lit
+Bolt.019|Material.017
+Bolt.020|Lit
+Bolt.021|Lit
+Bolt.022|Material.017
+Bolt.023|Lit
+Bolt.024|Material.017
+Bolt.025|Lit
+Bolt.026|Lit
+Bolt.027|Lit
+Bolt.028|Lit
+Bolt.029|Lit
+Bolt.030|Lit
+Bolt.031|Lit
+Bolt.032|Lit
+Bolt.033|Lit
+Bolt.034|Lit
+Bolt.035|Lit
+Bolt.036|Lit
+Bolt.037|Lit
+Bolt.038|Lit
+Bolt.040|Lit
+Bolt.041|Lit
+Bolt.042|Lit
+Bolt.043|Lit
+Bolt.044|Lit
+Bolt.045|Lit
+Bolt.046|Lit
+Bolt.047|Lit
+Bolt.048|Lit
+Bolt.049|Lit
+Bolt.050|Lit
+Bolt.051|Material.017
+Bolt.052|Lit
+Bolt.053|Lit
+Bolt.054|Lit
+Bolt.055|Lit
+Bolt.056|Material.017
+Bolt.057|Lit
+Bolt.058|Lit
+Bolt.085|Material.017
+Circle.017|Cir.001, Cir.006
+Circle.018|Lit
+Cube.109|Cube.084
+Cube.110|Cyl.081, Cyl.082
+Cube.111|Lit
+Cube.112|Cube.073
+Cube.113|Cube.073
+Cylinder.143|Lit
+Cylinder.144|Upper_Shock
+Cylinder.153|Material.017
+Cylinder.154|Upper_Shock
+Cylinder.155|Cyl.106, Cyl.109_Detail,Cyl.106, Cyl.109_Metal
+Cylinder.156|Lit,Lit
+Cylinder.157|Cyl.106, Cyl.109_Metal,Cyl.106, Cyl.109_Detail
+Cylinder.158|Lit,Lit
+Cylinder.159|Lit
+Cylinder.160|Material.017
+Cylinder.161|Lit
+Cylinder.162|Ban.005
+Cylinder.163|Lit
+Cylinder.164|Cyl.098, Cyl.074_Black,Cyl.098, Cyl.074_Metal
+Cylinder.165|Cyl.094, Cyl.097
+Cylinder.166|Cyl.089, Cyl.096
+Cylinder.167|Cyl.093, Cyl.095_BlackMetal,Cyl.093, Cyl.095_WhiteMetal
+Cylinder.168|Cyl.094, Cyl.097
+Cylinder.169|Lit,Lit
+Cylinder.170|Cyl.089, Cyl.096
+Cylinder.171|Lit
+Cylinder.172|Lit
+Cylinder.173|Lit
+Cylinder.174|Cyl.075, Cyl.076
+Cylinder.175|Lit
+Cylinder.176|Lit,Lit
+Nut.011|Material.017
+Nut.012|Lit
+Nut.013|Lit
+Nut.014|Material.017
+Nut.015|Material.017
+Nut.016|Lit
+Nut.023|Lit
+Nut.024|Lit
+Nut.025|Lit
+Nut.026|Lit
+Nut.027|Lit
+Nut.028|Lit
+Nut.029|Lit
+Nut.030|Lit
+Nut.031|Lit
+Nut.032|Lit
+Nut.033|Lit
+Nut.034|Lit
+Nut.035|Lit
+Nut.036|Lit
+Nut.037|Lit
+Nut.038|Lit
+Rear Damper|Lit
+Rear Damper.001|Shock Absorber
+BezierCurve.025|Material.050
+BezierCurve.027|Material.050
+Cylinder.041|FuelPump 1
+Cylinder.042|EDGE.001
+Cylinder.128|EDGE.001
+Cylinder.134|Material.050
+Cylinder.138|Material.050
+Cylinder.141|Material.098
+Transparan|Material.015
+Cylinder.076|metal
+Cylinder.133|red
+Cylinder.076|Transparan
+Cylinder.133|Transparan
+Cylinder.076|metal
+Cylinder.133|metal
+BezierCurve.049-ghost|Transparent,Transparent
+BezierCurve.049-bad|Black,hazard jaring
+BezierCurve.049-good|Silver steel,Silver steel
+BezierCurve.040|Material.020
+Cylinder.145|metal
+Cube.108|ShooterFPSWeapon
+BezierCurve.024|Black
+BezierCurve.026|Black
+BezierCurve.033|Black
+BezierCurve.039|Black
+BezierCurve.041|Black
+BezierCurve.043|Black
+BezierCurve.044|black
+BezierCurve.045|_2021_Toyota_Fortuner_G_V_and_Q_WindowsTrims.004
+BezierCurve.047|Black
+BezierCurve.053|_2021_Toyota_Fortuner_G_V_and_Q_Chrome1.002
+BezierCurve.054|_2021_Toyota_Fortuner_G_V_and_Q_Chrome1.002
+BezierCurve.055|Lit
+BezierCurve.056|Black
+BezierCurve.491|Black
+Bolt Hex Low_LowPoly.012|baut.004
+Cube.076|Material.051
+Cube.078|Black
+Cube.079|Lit
+Cube.082|Lit
+Cylinder.037|Material.051
+Cylinder.038|Ban.002,EDGE.009
+Cylinder.039|Ban.002,EDGE.009
+Cylinder.040|Material.051
+Cylinder.057|Material.010
+Cylinder.058|Material.010
+Cylinder.059|Lit
+Cylinder.060|Lit
+Cylinder.063|Material.051
+Cylinder.064|Material.051
+Cylinder.067|_2021_Toyota_Fortuner_G_V_and_Q_WindowsTrims.002
+Cylinder.129|_2021_Toyota_Fortuner_G_V_and_Q_WindowsTrims.002
+Cylinder.130|_2021_Toyota_Fortuner_G_V_and_Q_WindowsTrims.002
+Cylinder.131|_2021_Toyota_Fortuner_G_V_and_Q_WindowsTrims.002
+Cylinder.132|_2021_Toyota_Fortuner_G_V_and_Q_WindowsTrims.002
+FLEXIBLE RUBBER BOOT|Ban.001
+FLEXIBLE RUBBER BOOT.001|Black
+BezierCurve.028|Black
+BezierCurve.052|Black
+Hyundai_Sonata_2016___Sko_174|Black
+Hyundai_Sonata_2016___Sko_175|Black
+Hyundai_Sonata_2016___Sko_210|Black
+Hyundai_Sonata_2016___Sko_230|Black
+pipe.001|pipe.002
+return and feen.002|metal

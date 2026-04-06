@@ -1,0 +1,122 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cc138abf5f306d408a6c517a2103cd8, type: 3}
+  m_Name: P0300
+  m_EditorClassIdentifier: 
+  obdCode: P0300
+  codeTitle: 
+  quest:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  quest_template:
+  - {fileID: 11400000, guid: 5a97de06aea48a9428fba7304da25010, type: 2}
+  - {fileID: 11400000, guid: 5a97de06aea48a9428fba7304da25010, type: 2}
+  - {fileID: 11400000, guid: 5a97de06aea48a9428fba7304da25010, type: 2}
+  indexKamera: 
+  carComponentModelList: []
+  procedureItem:
+  - name_comp: obd2 scanner
+    desc_before: 
+    desc_after: 
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 0
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  - name_comp: ignition coil
+    desc_before: 
+    desc_after: 
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 0
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  - name_comp: spark plug
+    desc_before: 
+    desc_after: 
+    isRotateChange: 0
+    rotation: {x: 0, y: 0, z: 0}
+    isPosChange: 0
+    position: {x: 0, y: 0, z: 0}
+    isKompChange: 0
+    questComp: 
+    compParent: 
+    pos: {x: 0, y: 0, z: 0}
+    rot: {x: 0, y: 0, z: 0}
+    isMatChange: 0
+    mats: {fileID: 0}
+    need: 0
+  _panelContents:
+  - panelName: Code Description
+    contentDescription: 'This fault describes a Random/Multiple Cylinder Misfire
+      (often code P0300). The Powertrain Control Module (PCM) has detected that one
+      or more engine cylinders are failing to fire correctly, but it cannot pinpoint
+      the fault to a specific cylinder.<br><br>A critical sign is a flashing Check
+      Engine Light, which indicates a severe misfire capable of damaging the catalytic
+      converter. Other symptoms include a noticeable lack of power, a rough or stumbling
+      idle, hesitation, and difficulty starting the engine. The problem usually stems
+      from an issue common to all cylinders, such as worn-out spark plugs, low fuel
+      pressure, a significant vacuum leak, or a faulty crankshaft sensor.
+
+      <br>
+
+      NOTE:
+      Press the Next button to view the details of Key Signs.'
+  - panelName: Key Signs
+    contentDescription: "\u2022 Check Engine Light turns on<br>\r\n\u2022 Check Engine
+      Light may flash<br>\r\n\u2022 Engine lacks the required power<br>\r\n\u2022
+      The engine may be difficult to start<br>\r\n\u2022 The engine may stumble and
+      hesitate often\n<br>\nNOTE: Press the Next button to view the details of Possible
+      Causes."
+  - panelName: Possible Causes
+    contentDescription: "\u2022 Bad or worn out spark plugs<br>\r\n\u2022 Low fuel
+      pressure<br>\r\n\u2022 Vacuum leak<br>\r\n\u2022 Faulty catalytic converter<br>\r\n\u2022
+      Faulty fuel injector<br>\r\n\u2022 Bad coil<br>\r\n\u2022 The faulty camshaft
+      position sensor<br>\r\n\u2022 Bad crankshaft sensor<br>\n\u2022 Trouble with
+      distributor\n<br>\nNOTE: Press the Next button to do the Diagnostic Procedures."
+  DiagnosticCompleted: 0
+  component_good:
+  - spark_plug
+  - fuel_injector
+  QuestCompleted: 000000
+  procedureSteps:
+  - instructionText: Check whether there are loose, open or short wires in ignition
+      coils
+    ComponentName: 
+    instructionImage: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  - instructionText: Investigate whether spark plugs and their wires are in good
+      condition
+    ComponentName: 
+    instructionImage: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  - instructionText: Check fuel injectors to view whether they are in good condition
+      or not
+    ComponentName: 
+    instructionImage: {fileID: 0}
+  steps:
+  - {fileID: 11400000, guid: 5bd0f81f3ad983c49ac17d4ba2d94460, type: 2}
+  - {fileID: 11400000, guid: f7d059fb8311eff4cb2a905427f397e4, type: 2}
+  - {fileID: 11400000, guid: b7d171749d2a980459941e501bbe3cfa, type: 2}

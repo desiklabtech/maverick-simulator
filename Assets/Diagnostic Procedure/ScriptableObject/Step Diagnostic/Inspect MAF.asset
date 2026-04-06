@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc207b3b28ae76a429cab103d0da4165, type: 3}
+  m_Name: Inspect MAF
+  m_EditorClassIdentifier: 
+  subSteps: []
+  instructionText:
+  - instructionText: Inspect MAF Sensor
+    markerID: 9
+    completeBy: 0
+  stepName: Inspect MAF Sensor
+  stringPosition: MAF Sensor
+  location_name: MAF Sensor
+  stepType: 
+  startAnimation: 
+  isCompletedStep: 0
+  currentSubIndex: -1
+  index: 0
+  point_nav: 0
+  targetComponentName: MAF Sensor
+  inspectDistance: 0.5
+  diagnosis: 0

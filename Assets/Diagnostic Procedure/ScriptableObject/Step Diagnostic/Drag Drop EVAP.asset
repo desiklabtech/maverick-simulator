@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 302f3270164b3764a997526969037311, type: 3}
+  m_Name: Drag Drop EVAP
+  m_EditorClassIdentifier: 
+  subSteps:
+  - {fileID: 11400000, guid: e42048ee3b7e6d242b8fd47806ea523e, type: 2}
+  - {fileID: 11400000, guid: a1f97a77726f7b746a6592fd9836645b, type: 2}
+  instructionText: []
+  stepName: Change EVAP Hoses
+  stringPosition: EVAP hoses
+  location_name: EVAP hoses
+  stepType: change_component
+  startAnimation: 
+  unlockSteps: []
+  isCompletedStep: 0
+  isUnlocked: 0
+  currentSubIndex: 0
+  index: 0
+  point_nav: 0
+  draggableObjectName: evap_hoses
+  dropTargetName: EVAP hoses
+  isInstall: 0
+  cek: 0

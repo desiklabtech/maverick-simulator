@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cc138abf5f306d408a6c517a2103cd8, type: 3}
+  m_Name: P0442
+  m_EditorClassIdentifier: 
+  obdCode: P0442
+  codeTitle: 
+  _panelContents:
+  - panelName: Code Description
+    contentDescription: 'This error code indicates that your vehicle''s computer
+      (PCM) has detected a very small leak within the Evaporative Emission Control
+      (EVAP) system, which is designed to prevent fuel vapors from escaping into
+      the atmosphere. The most common symptom you''ll notice is the Check Engine
+      Light coming on, and you may also experience slightly poor fuel economy. While
+      there are several potential causes, the issue is very often linked to a simple
+      problem with the gas cap, which might be loose, missing, or have a damaged
+      seal. Other possible sources of the leak include damaged or loose EVAP hoses,
+      a bad purge valve that fails to close properly, a cracked or leaking charcoal
+      canister, or a minor leakage in the fuel tank itself.<br>
+
+      NOTE: Press
+      the Next button to view the details of Key Signs.
+
+'
+  - panelName: Key Signs
+    contentDescription: "\u2022 Check Engine Light may come on<br>\r\n\u2022 Poor
+      fuel economy<br>\r\nNOTE: Press the Next button to view the details of Possible
+      Causes.\r"
+  - panelName: Possible Causes
+    contentDescription: "\u2022 Damaged or loose EVAP hoses<br>\r\n\u2022 Bad purge
+      valve<br>\r\n\u2022 The gas cap is loose, missing or damaged<br>\r\n\u2022
+      The charcoal canister is leaking<br>\r\n\u2022 A leakage in the fuel tank<br>\r\nNOTE:
+      Press the Next button to view the details of Diagnostic Procedure.\r"
+  procedureSteps:
+  - instructionText: Examine that purge valve (solenoid) has no leaks
+    ComponentName: 
+    instructionImage: {fileID: 0}
+  - instructionText: "Examine gas cap to view if it\u2019s installed firmly"
+    ComponentName: 
+    instructionImage: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  - instructionText: Check charcoal canister and fuel tank for leaks and cracks
+    ComponentName: 
+    instructionImage: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  - instructionText: "If the above doesn\u2019t solve the issue, then conduct a smoke
+      test"
+    ComponentName: 
+    instructionImage: {fileID: 0}
+  - instructionText: Inspect for disconnected or damaged EVAP hoses
+    ComponentName: 
+    instructionImage: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+  carComponentModelList:
+  - componentName: 
+    componentPrefab: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 0, y: 0, z: 0}
+  - componentName: 
+    componentPrefab: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 0, y: 0, z: 0}
+  - componentName: 
+    componentPrefab: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 0, y: 0, z: 0}
+  - componentName: 
+    componentPrefab: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 0, y: 0, z: 0}
+  - componentName: 
+    componentPrefab: {fileID: 0}
+    position: {x: 0, y: 0, z: 0}
+    rotation: {x: 0, y: 0, z: 0}
+    scale: {x: 0, y: 0, z: 0}
+  component_good:
+  - {fileID: 11400000, guid: 2edf94ba08718dc4ca66d1a1bdcb1a98, type: 2}
+  procedureItem:
+  - name_comp: gas_cap
+  - name_comp: evap
+  - name_comp: fuel_tank
+  - name_comp: gas_cap
+  - name_comp: smoke_test
+  DiagnosticCompleted: 0
+  QuestCompleted: 0000000000
+  steps:
+  - {fileID: 11400000, guid: 1d4405ab9d31d674688da306dcfd54c9, type: 2}
+  - {fileID: 11400000, guid: 3aa3d07e2e987a94294f4f0daee00afb, type: 2}
+  - {fileID: 11400000, guid: 09516ed37aa78dd44a605a66bdca65d7, type: 2}
+  - {fileID: 11400000, guid: 23a0f1a59a7a4b64c88d618c51d162ac, type: 2}
+  - {fileID: 11400000, guid: 735cce54e155f74499deccdaabea94eb, type: 2}
